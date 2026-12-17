@@ -316,7 +316,7 @@ async function main() {
   const viaNotes: string[] = [];
 
   for (const page of PAGES) {
-    let text = '';
+    let text: string;
     try {
       const fetched = await fetchPage(page.url);
       if (fetched.status >= 400 || !fetched.text) {
